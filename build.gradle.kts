@@ -18,7 +18,7 @@ extra.set(
 plugins {
     kotlin("jvm") version "2.4.21"
     kotlin("plugin.serialization") version "2.4.21"
-    id("com.palantir.git-version") version "5.1.0"
+    id("com.palantir.git-version") version "5.2.0"
     id("java-gradle-plugin")
     id("com.gradle.plugin-publish") version "2.2.1"
 }
@@ -37,7 +37,7 @@ repositories {
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.12.0")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
     compileOnly("io.github.dsdolzhenko:gradle-dotenv-plugin:$dotenvPluginVersion")
     testImplementation(kotlin("test"))
     testImplementation(gradleTestKit())
